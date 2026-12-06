@@ -1164,7 +1164,8 @@ fn start_shell_on_bus(
 fn quick_lock(binary: &Path) -> ChildGuard {
     home(binary);
     key("space");
-    for _ in 0..3 {
+    // Quick settings opens on Brightness. Lock is the eighth row.
+    for _ in 0..7 {
         quick_menu_down();
     }
     // This final key launches a new credential client asynchronously. Retain
