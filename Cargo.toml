@@ -9,11 +9,12 @@ description = "Independent ext-session-lock client with current-user PAM authent
 
 [workspace]
 resolver = "2"
+exclude = ["vendor/alcairn-libs"]
 
 [dependencies]
-alcard-l10n = { path = "../../crates/alcard-l10n" }
-alcard-ui = { path = "../../crates/alcard-ui" }
-alcard-lock-state = { path = "../../crates/alcard-lock-state" }
+alcard-l10n = { path = "vendor/alcairn-libs/rust/crates/alcard-l10n" }
+alcard-ui = { path = "vendor/alcairn-libs/rust/crates/alcard-ui" }
+alcard-lock-state = { path = "vendor/alcairn-libs/rust/crates/alcard-lock-state" }
 smithay-client-toolkit = { version = "=0.21.1", default-features = false, features = ["calloop", "xkbcommon"] }
 tiny-skia = { version = "=0.12.0", default-features = false, features = ["std", "simd"] }
 wayland-client = "0.31.15"
