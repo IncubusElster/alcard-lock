@@ -1172,7 +1172,7 @@ fn quick_lock(binary: &Path) -> ChildGuard {
     // its current virtual device until that client exits, including slow PAM
     // startup; replacing it after launch would miss the same keymap race.
     let mut command = Command::new("wtype");
-    command.args(["-s", "80", "-k", "space", "-s", "300000"]);
+    command.args(["-s", "80", "-k", "Return", "-s", "300000"]);
     let keyboard = ChildGuard::spawn(command);
     settle();
     keyboard
